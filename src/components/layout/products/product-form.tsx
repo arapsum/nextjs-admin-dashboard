@@ -37,8 +37,6 @@ const baseSchema = z.object({
     .min(2, "Product needs at least two images"),
 });
 
-type BaseInputs = z.infer<typeof baseSchema>;
-
 const STEPS = [
   { label: "Product Details", description: "Basic info & images" },
   { label: "Variants", description: "SKU, pricing & stock" },
@@ -124,7 +122,7 @@ function BaseForm({ control }: { control: Control<FormInputs> }) {
                 placeholder="Select category"
                 label="Category"
                 options={categories.map((cat) => ({
-                  label: cat.name,
+                  label: cat.name.charAt(0).toUpperCase() + cat.name.slice(1),
                   value: cat.id,
                 }))}
               />

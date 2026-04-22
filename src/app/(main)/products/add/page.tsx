@@ -1,7 +1,6 @@
 import { ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { ProductForm } from "@/components/layout/products/product-form";
-// import { ProductForm } from "@/components/layout/product-form";
 import { Button } from "@/components/ui";
 
 export default function Page() {
